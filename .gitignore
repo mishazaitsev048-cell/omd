@@ -7,3 +7,5 @@ venv/
 .vscode/
 .DS_Store
 .mypy_cache/
+
+function_output.txt
